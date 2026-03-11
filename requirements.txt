@@ -1,0 +1,9 @@
+langchain
+langchain-google-genai
+SpeechRecognition
+pyttsx3
+psutil
+pyautogui
+deep-translator
+pyaudio
+python-dotenv
